@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+personal_color/mediapipe_models/
+test_preprocessed_sample.png

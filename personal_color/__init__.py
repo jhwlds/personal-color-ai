@@ -1,0 +1,1 @@
+"""Personal color AI — CS 470 project package."""

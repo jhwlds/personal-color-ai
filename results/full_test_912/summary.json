@@ -1,0 +1,42 @@
+{
+  "run_id": "full_test_912",
+  "n_images": 912,
+  "indices_fingerprint": "ed6cd774832a",
+  "device": "mps",
+  "models": {
+    "efficientnetv2s": {
+      "status": "ok",
+      "accuracy": 0.643640350877193,
+      "macro_f1": 0.6351383000142764,
+      "per_class_accuracy": {
+        "autumn": 0.5405405405405406,
+        "spring": 0.5517241379310345,
+        "summer": 0.6344086021505376,
+        "winter": 0.821969696969697
+      },
+      "majority_class": "winter",
+      "majority_baseline_accuracy": 0.2894736842105263,
+      "n_samples": 912,
+      "n_errors": 325,
+      "avg_inference_ms": 16.649641260964962,
+      "std_inference_ms": 6.027107092893525
+    },
+    "clip_zero_shot": {
+      "status": "ok",
+      "accuracy": 0.31140350877192985,
+      "macro_f1": 0.2978686804266446,
+      "per_class_accuracy": {
+        "autumn": 0.25096525096525096,
+        "spring": 0.3793103448275862,
+        "summer": 0.16666666666666666,
+        "winter": 0.42045454545454547
+      },
+      "majority_class": "winter",
+      "majority_baseline_accuracy": 0.2894736842105263,
+      "n_samples": 912,
+      "n_errors": 628,
+      "avg_inference_ms": 18.154996192982523,
+      "std_inference_ms": 5.9138939903063745
+    }
+  }
+}

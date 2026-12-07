@@ -1,0 +1,30 @@
+{
+  "model": "clip_zero_shot",
+  "metrics": {
+    "accuracy": 0.0,
+    "macro_f1": 0.0,
+    "per_class_accuracy": {
+      "autumn": 0.0,
+      "spring": 0.0,
+      "summer": 0.0,
+      "winter": 0.0
+    },
+    "majority_class": "autumn",
+    "majority_baseline_accuracy": 0.25,
+    "n_samples": 8,
+    "n_errors": 8,
+    "avg_inference_ms": 229.17899499999896,
+    "std_inference_ms": 569.1923059415733
+  },
+  "device": "mps",
+  "indices": [
+    45,
+    66,
+    314,
+    322,
+    487,
+    533,
+    718,
+    865
+  ]
+}

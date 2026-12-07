@@ -1,0 +1,17 @@
+index,true_season,disagree,pred_efficientnetv2s,pred_clip_zero_shot
+9,autumn,True,autumn,spring
+45,autumn,False,winter,winter
+66,autumn,True,autumn,winter
+73,autumn,True,autumn,winter
+292,spring,False,autumn,autumn
+314,spring,False,autumn,autumn
+322,spring,True,spring,autumn
+365,spring,False,spring,spring
+487,summer,True,spring,winter
+533,summer,True,summer,spring
+544,summer,True,summer,winter
+687,winter,True,autumn,summer
+718,winter,True,winter,spring
+865,winter,True,winter,autumn
+879,winter,True,winter,autumn
+894,winter,False,winter,winter

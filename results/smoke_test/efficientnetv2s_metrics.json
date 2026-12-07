@@ -1,0 +1,30 @@
+{
+  "model": "efficientnetv2s",
+  "metrics": {
+    "accuracy": 0.625,
+    "macro_f1": 0.6166666666666667,
+    "per_class_accuracy": {
+      "autumn": 0.5,
+      "spring": 0.5,
+      "summer": 0.5,
+      "winter": 1.0
+    },
+    "majority_class": "autumn",
+    "majority_baseline_accuracy": 0.25,
+    "n_samples": 8,
+    "n_errors": 3,
+    "avg_inference_ms": 250.79558349999863,
+    "std_inference_ms": 613.750154985901
+  },
+  "device": "mps",
+  "indices": [
+    45,
+    66,
+    314,
+    322,
+    487,
+    533,
+    718,
+    865
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "selected_on_train": "default",
+  "per_prompt": {
+    "default": {
+      "accuracy": 0.125,
+      "macro_f1": 0.10795454545454546,
+      "per_class_accuracy": {
+        "autumn": 0.0,
+        "spring": 0.25,
+        "summer": 0.0,
+        "winter": 0.2
+      },
+      "majority_class": "winter",
+      "majority_baseline_accuracy": 0.3125,
+      "n_samples": 16,
+      "n_errors": 14,
+      "avg_inference_ms": 16.07109643750082,
+      "std_inference_ms": 4.030112330431524
+    },
+    "descriptive": {
+      "accuracy": 0.125,
+      "macro_f1": 0.07692307692307693,
+      "per_class_accuracy": {
+        "autumn": 0.0,
+        "spring": 0.5,
+        "summer": 0.0,
+        "winter": 0.0
+      },
+      "majority_class": "winter",
+      "majority_baseline_accuracy": 0.3125,
+      "n_samples": 16,
+      "n_errors": 14,
+      "avg_inference_ms": 15.367536437500107,
+      "std_inference_ms": 3.9134664246814506
+    },
+    "short": {
+      "accuracy": 0.0625,
+      "macro_f1": 0.03333333333333333,
+      "per_class_accuracy": {
+        "autumn": 0.0,
+        "spring": 0.25,
+        "summer": 0.0,
+        "winter": 0.0
+      },
+      "majority_class": "winter",
+      "majority_baseline_accuracy": 0.3125,
+      "n_samples": 16,
+      "n_errors": 15,
+      "avg_inference_ms": 14.587200562500291,
+      "std_inference_ms": 2.837944097936922
+    }
+  }
+}

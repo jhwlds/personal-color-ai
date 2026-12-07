@@ -1,0 +1,10 @@
+{
+  "n_images": 16,
+  "n_all_agree": 5,
+  "n_disagree": 11,
+  "pairwise": {
+    "efficientnetv2s_vs_clip_zero_shot": {
+      "agreement_rate": 0.3125
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "run_id": "smoke_test",
+  "n_images": 8,
+  "indices_fingerprint": "fbb2a78f8878",
+  "device": "mps",
+  "models": {
+    "efficientnetv2s": {
+      "status": "ok",
+      "accuracy": 0.625,
+      "macro_f1": 0.6166666666666667,
+      "per_class_accuracy": {
+        "autumn": 0.5,
+        "spring": 0.5,
+        "summer": 0.5,
+        "winter": 1.0
+      },
+      "majority_class": "autumn",
+      "majority_baseline_accuracy": 0.25,
+      "n_samples": 8,
+      "n_errors": 3,
+      "avg_inference_ms": 250.79558349999863,
+      "std_inference_ms": 613.750154985901
+    },
+    "clip_zero_shot": {
+      "status": "ok",
+      "accuracy": 0.0,
+      "macro_f1": 0.0,
+      "per_class_accuracy": {
+        "autumn": 0.0,
+        "spring": 0.0,
+        "summer": 0.0,
+        "winter": 0.0
+      },
+      "majority_class": "autumn",
+      "majority_baseline_accuracy": 0.25,
+      "n_samples": 8,
+      "n_errors": 8,
+      "avg_inference_ms": 229.17899499999896,
+      "std_inference_ms": 569.1923059415733
+    },
+    "gemma3_ollama": {
+      "status": "unavailable",
+      "error": "Ollama not reachable at http://127.0.0.1:11434: HTTPConnectionPool(host='127.0.0.1', port=11434): Max retries exceeded with url: /api/tags (Caused by NewConnectionError(\"HTTPConnection(host='127.0.0.1', port=11434): Failed to establish a new connection: [Errno 61] Connection refused\"))"
+    }
+  }
+}
